@@ -1,0 +1,6 @@
+'Sqrt12.InnerStepPT.innerAnyBaseZero_eval_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.InnerStepPT.roundQToInt_eq_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.InnerStepPT.P.innerInit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.InnerStepPT.P.innerStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.InnerStepPT.P.innerFinalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.InnerStepPT.leaf_prod_weight_width_poly' depends on axioms: [propext, Classical.choice, Quot.sound]

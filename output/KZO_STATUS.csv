@@ -1,0 +1,2 @@
+window,state,evidence_basis,claims_verified,claims_total,lean_scan_clean,source_ok,lean_build_ok_projects,updated_utc
+KZO,DONE,静态复核(SHA-256/源码扫描)+实际执行(脚本/Lean 构建),31,31,True,True,dlog;ec-dlog-lean;binary-dlog;ec-dlog-sqrt12,2026-12-20T22:04:13Z

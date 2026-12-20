@@ -1,0 +1,72 @@
+{
+  "scanned_utc": "2026-12-20T22:04:13Z",
+  "lean_root": "repo/kzoacn-math/lean",
+  "total_lean_files": 2058,
+  "projects": {
+    "lean/dlog": {
+      "lean_files": 291,
+      "theorems": 5324,
+      "axiom_decls": 0,
+      "sorry": 0,
+      "admit": 0,
+      "native_decide": 0,
+      "unsafe": 0,
+      "implemented_by": 0,
+      "comment_only_sorry": 0
+    },
+    "lean/binary-dlog": {
+      "lean_files": 1045,
+      "theorems": 8204,
+      "axiom_decls": 0,
+      "sorry": 0,
+      "admit": 0,
+      "native_decide": 0,
+      "unsafe": 7,
+      "implemented_by": 0,
+      "comment_only_sorry": 0
+    },
+    "lean/ec-dlog": {
+      "lean_files": 106,
+      "theorems": 3569,
+      "axiom_decls": 0,
+      "sorry": 0,
+      "admit": 0,
+      "native_decide": 0,
+      "unsafe": 0,
+      "implemented_by": 0,
+      "comment_only_sorry": 0
+    },
+    "lean/ec-dlog-lean": {
+      "lean_files": 527,
+      "theorems": 8309,
+      "axiom_decls": 0,
+      "sorry": 0,
+      "admit": 0,
+      "native_decide": 0,
+      "unsafe": 0,
+      "implemented_by": 0,
+      "comment_only_sorry": 0
+    },
+    "lean/ec-dlog-sqrt12": {
+      "lean_files": 89,
+      "theorems": 3799,
+      "axiom_decls": 0,
+      "sorry": 0,
+      "admit": 0,
+      "native_decide": 0,
+      "unsafe": 0,
+      "implemented_by": 0,
+      "comment_only_sorry": 3
+    }
+  },
+  "totals": {
+    "sorry": 0,
+    "admit": 0,
+    "axiom_decls": 0,
+    "native_decide": 0,
+    "unsafe": 7,
+    "implemented_by": 0
+  },
+  "clean": true,
+  "note": "comment-only mentions of sorry counted separately; token scan is not a Lean parser"
+}

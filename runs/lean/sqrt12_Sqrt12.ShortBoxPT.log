@@ -1,0 +1,8 @@
+'Sqrt12.ShortBoxPT.P.sbEvalLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ShortBoxPT.P.sbCursorInit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ShortBoxPT.P.sbCursorStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ShortBoxPT.P.sbCursorResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ShortBoxPT.sbCursorRun_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ShortBoxPT.sbCursor_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ShortBoxPT.sbTotalSteps_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ShortBoxPT.sbCursorRun_width_le' depends on axioms: [propext, Classical.choice, Quot.sound]

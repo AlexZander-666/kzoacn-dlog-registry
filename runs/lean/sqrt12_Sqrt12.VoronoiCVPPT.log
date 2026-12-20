@@ -1,0 +1,7 @@
+'Sqrt12.VoronoiCVPPT.qInv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.VoronoiCVPPT.posDef_dom_of_invNormExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.VoronoiCVPPT.P_qInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.VoronoiCVPPT.P_invNormExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.VoronoiCVPPT.P_cvp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.VoronoiCVPPT.P_preprocessVoronoi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.VoronoiCVPPT.P_allMinCosetReps' depends on axioms: [propext, Classical.choice, Quot.sound]

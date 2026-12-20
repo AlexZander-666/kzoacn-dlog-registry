@@ -1,0 +1,6 @@
+'Sqrt12.JointWindowPT.evalShortBox_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.JointWindowPT.P.evalShortBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.JointWindowPT.jwBuildSpec_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.JointWindowPT.jwBuildSpec_exactSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.JointWindowPT.approxDoubleExt_sum_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.JointWindowPT.P.approxDoubleExt' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,245 @@
+{
+  "schema": "kzo-dlog-skills-v1",
+  "date": "2026-12-20",
+  "scope": "repository-local; not installed into personal skills",
+  "skills": [
+    {
+      "name": "kzo-autonomous-control",
+      "path": ".agents/skills/kzo-autonomous-control/SKILL.md",
+      "version": "0.1.0",
+      "status": "initial_project_workflow",
+      "content_sha256": "3b34265db3e4083f964cb92b16a3f5ba1a33b55f57e229b257c9cfbcf182a08d",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": []
+    },
+    {
+      "name": "kzo-axiom-audit",
+      "path": ".agents/skills/kzo-axiom-audit/SKILL.md",
+      "version": "0.1.1",
+      "status": "auto_revised",
+      "content_sha256": "85ff7baecc02528b03209a19727eeb2fb91850233fde0ac975e1f9df6a754a97",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md",
+        "evidence/claims.json",
+        "experiments/exp-20261220T102124Z-kzo-axiom-audit/validation.json"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": [
+        {
+          "version": "0.1.0",
+          "content_sha256": "8c76f934137a74d0b93fb98db03a5e6a2e0ebf2a270941f230515d4994e6f5aa"
+        }
+      ],
+      "prior_content_sha256": "8c76f934137a74d0b93fb98db03a5e6a2e0ebf2a270941f230515d4994e6f5aa",
+      "change_reason": "cycle 1 claim lessons: KZO-C15,KZO-C16,KZO-C17（学习记录追加；版本 0.1.0 -> 0.1.1）"
+    },
+    {
+      "name": "kzo-gap-analysis",
+      "path": ".agents/skills/kzo-gap-analysis/SKILL.md",
+      "version": "0.1.1",
+      "status": "auto_revised",
+      "content_sha256": "279bd01ddb81b84d4e21eec8491efdbea1ad6ce87253d08f68e3f5d2c7200a94",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md",
+        "evidence/claims.json",
+        "experiments/exp-20261220T102124Z-kzo-gap-analysis/validation.json"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": [
+        {
+          "version": "0.1.0",
+          "content_sha256": "92cbd4f618951ebaeaaae3d9118eaa2a25dc339c696282bf1910076bbc79093d"
+        }
+      ],
+      "prior_content_sha256": "92cbd4f618951ebaeaaae3d9118eaa2a25dc339c696282bf1910076bbc79093d",
+      "change_reason": "cycle 1 claim lessons: KZO-C29,KZO-C30,KZO-C31（学习记录追加；版本 0.1.0 -> 0.1.1）"
+    },
+    {
+      "name": "kzo-lean-build",
+      "path": ".agents/skills/kzo-lean-build/SKILL.md",
+      "version": "0.1.1",
+      "status": "auto_revised",
+      "content_sha256": "a173480ee63b84d5df9cb57655a447f4094aba56e1d94cd2ed49876319e77a1a",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md",
+        "evidence/claims.json",
+        "experiments/exp-20261220T102124Z-kzo-lean-build/validation.json"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": [
+        {
+          "version": "0.1.0",
+          "content_sha256": "f97845e4d4ebe5df6eadf40b76ae5edd6c95933851d14813ba16ec27d352f164"
+        }
+      ],
+      "prior_content_sha256": "f97845e4d4ebe5df6eadf40b76ae5edd6c95933851d14813ba16ec27d352f164",
+      "change_reason": "cycle 1 claim lessons: KZO-C18,KZO-C19,KZO-C20,KZO-C21,KZO-C22（学习记录追加；版本 0.1.0 -> 0.1.1）"
+    },
+    {
+      "name": "kzo-lean-sorry-audit",
+      "path": ".agents/skills/kzo-lean-sorry-audit/SKILL.md",
+      "version": "0.1.1",
+      "status": "auto_revised",
+      "content_sha256": "754b7bda9e263fe7d81f0391279e42fe0550f2d683f9eb22770b3b0c7771758f",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md",
+        "evidence/claims.json",
+        "experiments/exp-20261220T102124Z-kzo-lean-sorry-audit/validation.json"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": [
+        {
+          "version": "0.1.0",
+          "content_sha256": "372fda01c447314970fed8c0122331bb0bb1693fceb366c5e0969cb985e76b48"
+        }
+      ],
+      "prior_content_sha256": "372fda01c447314970fed8c0122331bb0bb1693fceb366c5e0969cb985e76b48",
+      "change_reason": "cycle 1 claim lessons: KZO-C23,KZO-C24（学习记录追加；版本 0.1.0 -> 0.1.1）"
+    },
+    {
+      "name": "kzo-original-result",
+      "path": ".agents/skills/kzo-original-result/SKILL.md",
+      "version": "0.1.0",
+      "status": "initial_project_workflow",
+      "content_sha256": "7c3bc1e3863a3f9b31f057c4d1b2994082472aa93f538312d76de231faf19dfe",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": []
+    },
+    {
+      "name": "kzo-result-records",
+      "path": ".agents/skills/kzo-result-records/SKILL.md",
+      "version": "0.1.1",
+      "status": "auto_revised",
+      "content_sha256": "efe43790f4e8d35311d4d9671dd29ca0e1eeac40387cfe1f412db1fd8ecd1d18",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md",
+        "evidence/claims.json",
+        "experiments/exp-20261220T102124Z-kzo-result-records/validation.json"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": [
+        {
+          "version": "0.1.0",
+          "content_sha256": "76b0783fe3ca7970d047c71ac32788ba2844af8f8995045203cc0fd1a2cc2e50"
+        }
+      ],
+      "prior_content_sha256": "76b0783fe3ca7970d047c71ac32788ba2844af8f8995045203cc0fd1a2cc2e50",
+      "change_reason": "cycle 1 claim lessons: KZO-C01,KZO-C02,KZO-C03（学习记录追加；版本 0.1.0 -> 0.1.1）"
+    },
+    {
+      "name": "kzo-self-improve",
+      "path": ".agents/skills/kzo-self-improve/SKILL.md",
+      "version": "0.1.0",
+      "status": "initial_project_workflow",
+      "content_sha256": "58ada438fd7d87c310422c87d78db1725f7c903b0b8764a32efb80ed097d5b37",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": []
+    },
+    {
+      "name": "kzo-source-integrity",
+      "path": ".agents/skills/kzo-source-integrity/SKILL.md",
+      "version": "0.1.1",
+      "status": "auto_revised",
+      "content_sha256": "c94946675fe69da1e2ade5c0d09ded06fb68c9190f799e4718f54ef2a123da73",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md",
+        "evidence/claims.json",
+        "experiments/exp-20261220T102124Z-kzo-source-integrity/validation.json"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": [
+        {
+          "version": "0.1.0",
+          "content_sha256": "d04138df296f7fc3a9c4a37f56f68bc2d2eb64f0ca241d664e7a88e41f6243d4"
+        }
+      ],
+      "prior_content_sha256": "d04138df296f7fc3a9c4a37f56f68bc2d2eb64f0ca241d664e7a88e41f6243d4",
+      "change_reason": "cycle 1 claim lessons: KZO-C25,KZO-C26,KZO-C27,KZO-C28（学习记录追加；版本 0.1.0 -> 0.1.1）"
+    },
+    {
+      "name": "kzo-statement-scope",
+      "path": ".agents/skills/kzo-statement-scope/SKILL.md",
+      "version": "0.1.1",
+      "status": "auto_revised",
+      "content_sha256": "4915e38e0122d337f1d8c3e0b4721a4f458d58842bb993a53b63bbad1b237cbd",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md",
+        "evidence/claims.json",
+        "experiments/exp-20261220T102124Z-kzo-statement-scope/validation.json"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": [
+        {
+          "version": "0.1.0",
+          "content_sha256": "66a5521e7b93aab270f4868d1ad90cf539c772dec67ebe5bf0cc4a3dbe8f901f"
+        }
+      ],
+      "prior_content_sha256": "66a5521e7b93aab270f4868d1ad90cf539c772dec67ebe5bf0cc4a3dbe8f901f",
+      "change_reason": "cycle 1 claim lessons: KZO-C04,KZO-C05,KZO-C06,KZO-C07,KZO-C08,KZO-C09,KZO-C10,KZO-C11,KZO-C12,KZO-C13,KZO-C14（学习记录追加；版本 0.1.0 -> 0.1.1）"
+    },
+    {
+      "name": "kzo-astra-consult",
+      "path": ".agents/skills/kzo-astra-consult/SKILL.md",
+      "version": "0.2.0",
+      "status": "manual_revised",
+      "content_sha256": "02a57c09775636f0c550403f12a650ce7c33031221563c1cace210057d02f063",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": [
+        {
+          "version": "0.1.0",
+          "content_sha256": "405e864d06829371ad7dc1fb257b1e05cb8e53bbeb4f5dd1a32ba8becb7002f9"
+        }
+      ],
+      "prior_content_sha256": "405e864d06829371ad7dc1fb257b1e05cb8e53bbeb4f5dd1a32ba8becb7002f9",
+      "change_reason": "L1a/L1b astra-probe methodology findings appended"
+    },
+    {
+      "name": "kzo-astra-probe-ledger",
+      "path": ".agents/skills/kzo-astra-probe-ledger/SKILL.md",
+      "version": "0.1.0",
+      "status": "initial_project_workflow",
+      "content_sha256": "325ec277f3900d5fbe4de832e9c99513f7699e89c69ac1b14e037dbb7845a0fb",
+      "validated_on_host": false,
+      "evidence": [
+        "GOAL.md",
+        "AGENTS.md"
+      ],
+      "change_policy": "Version and evaluate executable behavior changes; append-only doc changes via evolve.py",
+      "prior_revisions": []
+    }
+  ]
+}

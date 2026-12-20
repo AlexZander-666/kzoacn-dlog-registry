@@ -1,0 +1,115 @@
+{
+  "checked_utc": "2026-12-20T22:04:08Z",
+  "repo": "https://github.com/kzoacn/math.git",
+  "ok": true,
+  "mismatches": [],
+  "head": {
+    "expected": "35a9c813a692d6082cd4529753c92be8271028f2",
+    "actual": "35a9c813a692d6082cd4529753c92be8271028f2",
+    "ok": true
+  },
+  "tags": {
+    "dlog-v2.4": {
+      "expected": "43e5bf132614e70103354e709df0fe0dea905e1f",
+      "actual": "43e5bf132614e70103354e709df0fe0dea905e1f",
+      "ok": true
+    },
+    "binary-dlog-v1.3": {
+      "expected": "168dc1e3b353c9ebf66f97795c73689e6b26868b",
+      "actual": "168dc1e3b353c9ebf66f97795c73689e6b26868b",
+      "ok": true
+    },
+    "ec-dlog-sqrt12-v1": {
+      "expected": "90fe9f2b74a83b6138af0063688356711ea81b78",
+      "actual": "90fe9f2b74a83b6138af0063688356711ea81b78",
+      "ok": true
+    },
+    "ec-dlog-lean-v1": {
+      "expected": "da1a0f64cfafdffb6dc58934c458d2684a0ea0b2",
+      "actual": "da1a0f64cfafdffb6dc58934c458d2684a0ea0b2",
+      "ok": true
+    }
+  },
+  "files": {
+    "README.md": {
+      "expected": "605218c4252d14d2e8cb7938231c166fa0ad37b2070fc27b2f3aca8fb51cb55e",
+      "actual": "605218c4252d14d2e8cb7938231c166fa0ad37b2070fc27b2f3aca8fb51cb55e",
+      "ok": true
+    },
+    "CONTENTS.md": {
+      "expected": "10c782da25f803af71748222a0ed444491c4d2de5526db6c603de14d255b180a",
+      "actual": "10c782da25f803af71748222a0ed444491c4d2de5526db6c603de14d255b180a",
+      "ok": true
+    },
+    "history.md": {
+      "expected": "34691fdce401f85220ab5fc1af875203db63ceecf94e22b8fcf1d6e6e3acbaae",
+      "actual": "34691fdce401f85220ab5fc1af875203db63ceecf94e22b8fcf1d6e6e3acbaae",
+      "ok": true
+    },
+    "lean/dlog/DLog/Polyspace/DiscreteLog.lean": {
+      "expected": "ee969c94aa918362c34d5b7a492c8841874f659e4e01beded3c76033b980f10e",
+      "actual": "ee969c94aa918362c34d5b7a492c8841874f659e4e01beded3c76033b980f10e",
+      "ok": true
+    },
+    "lean/binary-dlog/formal/BinaryPT/PublicStatement.lean": {
+      "expected": "0c603fb32fb4d72d3b9ab100b782889cc8ff511cdec9c9ef84eb9ac30d37c126",
+      "actual": "0c603fb32fb4d72d3b9ab100b782889cc8ff511cdec9c9ef84eb9ac30d37c126",
+      "ok": true
+    },
+    "lean/ec-dlog-lean/certified/ECSolve/Verification.lean": {
+      "expected": "111ae96d200922b2da5deaa8db5ac46fb775ad7eb97a0e9f80df43d6a48392c2",
+      "actual": "111ae96d200922b2da5deaa8db5ac46fb775ad7eb97a0e9f80df43d6a48392c2",
+      "ok": true
+    },
+    "lean/ec-dlog-sqrt12/RateSqrtTwelve.lean": {
+      "expected": "1971a84408245a9783455a57e35fc4f627719878111f67a3d5b19a998d0e6119",
+      "actual": "1971a84408245a9783455a57e35fc4f627719878111f67a3d5b19a998d0e6119",
+      "ok": true
+    },
+    "lean/dlog/lakefile.toml": {
+      "expected": "5f119946340ceb789d0e79999462f70bf2c11da248daa7106a4663902737e8ab",
+      "actual": "5f119946340ceb789d0e79999462f70bf2c11da248daa7106a4663902737e8ab",
+      "ok": true
+    },
+    "lean/binary-dlog/formal/lakefile.toml": {
+      "expected": "0180506a61608c7eb081ad42072b9225860d45e05836a0a352cf72e930ad7664",
+      "actual": "0180506a61608c7eb081ad42072b9225860d45e05836a0a352cf72e930ad7664",
+      "ok": true
+    },
+    "lean/ec-dlog-lean/certified/lakefile.toml": {
+      "expected": "26d8e9d96360a9174ec22295532b66b192490b29000b95b4896d7828050a9b1d",
+      "actual": "26d8e9d96360a9174ec22295532b66b192490b29000b95b4896d7828050a9b1d",
+      "ok": true
+    },
+    "lean/dlog/lean-toolchain": {
+      "expected": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "actual": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "ok": true
+    },
+    "lean/binary-dlog/formal/lean-toolchain": {
+      "expected": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "actual": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "ok": true
+    },
+    "lean/ec-dlog-lean/certified/lean-toolchain": {
+      "expected": "ce4c4e3d87434b9663f46de25ce34b48a0cf0d392e0a320a0787b4674a2d7b61",
+      "actual": "ce4c4e3d87434b9663f46de25ce34b48a0cf0d392e0a320a0787b4674a2d7b61",
+      "ok": true
+    },
+    "lean/ec-dlog-sqrt12/lean-toolchain": {
+      "expected": "ce4c4e3d87434b9663f46de25ce34b48a0cf0d392e0a320a0787b4674a2d7b61",
+      "actual": "ce4c4e3d87434b9663f46de25ce34b48a0cf0d392e0a320a0787b4674a2d7b61",
+      "ok": true
+    },
+    "lean/ec-dlog-lean/verification/axioms.txt": {
+      "expected": "cc4e6925c6c6096bd82333f42176179c2938d687fbd4d8fed7a837f8ccb926d5",
+      "actual": "cc4e6925c6c6096bd82333f42176179c2938d687fbd4d8fed7a837f8ccb926d5",
+      "ok": true
+    },
+    "lean/dlog/verification/lean.sha256": {
+      "expected": "5c0c31ed737f7585caa8a53dcf126882fd8f83b25eaab5880640ceed380559ce",
+      "actual": "5c0c31ed737f7585caa8a53dcf126882fd8f83b25eaab5880640ceed380559ce",
+      "ok": true
+    }
+  }
+}

@@ -1,0 +1,5 @@
+'KzoOriginal.tendsto_log_div_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KzoOriginal.tendsto_loglog_div_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KzoOriginal.rate_subpolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KzoOriginal.rate_lt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KzoOriginal.sqrt12_lt_two_sqrt6' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'Sqrt12.QuadraticGaussFull.energy_eq_matQuad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadraticGaussFull.exists_gram_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadraticGaussFull.general_bilinear_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadraticGaussFull.quadGaussSum_eq_sum_children' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadraticGaussFull.certifiedRun_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadraticGaussFull.child_dom_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadraticGaussFull.stopping_at_max_depth' depends on axioms: [propext, Classical.choice, Quot.sound]

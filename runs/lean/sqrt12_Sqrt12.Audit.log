@@ -1,0 +1,6 @@
+Sqrt12.Theorem12.theorem_1_2_order_and_search : ECSolve.Specification.OrderAndSearchAt √12
+Sqrt12.Theorem12.theorem_1_2_search : ECSolve.Specification.SearchAt √12
+Sqrt12.Theorem12.theorem_1_2_all_fields : ECSolve.Specification.AllFieldsAt √12
+'Sqrt12.Theorem12.theorem_1_2_order_and_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.Theorem12.theorem_1_2_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.Theorem12.theorem_1_2_all_fields' depends on axioms: [propext, Classical.choice, Quot.sound]

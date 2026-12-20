@@ -1,0 +1,5 @@
+'Sqrt12.QuadraticGauss.sq_dist_ge_quarter_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadraticGauss.tsum_int_gaussian_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadraticGauss.stopping_rule_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadraticGauss.depth_stopping_guaranteed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadraticGauss.single_child_level_error' depends on axioms: [propext, Classical.choice, Quot.sound]

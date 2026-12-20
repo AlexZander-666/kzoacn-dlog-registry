@@ -1,0 +1,6 @@
+'Sqrt12.SphereSearchPT.queryLimit_le_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.SphereSearchPT.P.findScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.SphereSearchPT.P.currentQuery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.SphereSearchPT.P.searchStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.SphereSearchPT.P.smallOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.SphereSearchPT.P.extractAnswer' depends on axioms: [propext, Classical.choice, Quot.sound]

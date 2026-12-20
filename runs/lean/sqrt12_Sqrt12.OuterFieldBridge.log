@@ -1,0 +1,9 @@
+'Sqrt12.OuterFieldBridge.ctxPoly_fRemOfPres_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterFieldBridge.evalElem_elemToRingElem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterFieldBridge.P_fRemOfPres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterFieldBridge.P_elemToRingElem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterFieldBridge.buildSphereFamilyLinear_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterFieldBridge.buildSphereFamilyLinear_t_coeff_one_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Sqrt12.OuterFieldBridge.outer_query_recovery_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

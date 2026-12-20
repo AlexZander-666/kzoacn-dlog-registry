@@ -1,0 +1,8 @@
+'Sqrt12.OuterVMKit.discardArray_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterVMKit.allocArray_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterVMKit.withSmall_PT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterVMKit.withSmall_AoS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterVMKit.withSmall_Mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterVMKit.P_mkBranchScalarInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterVMKit.mkBranchScalarInput_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterVMKit.mkBranchScalarInput_width_le_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]

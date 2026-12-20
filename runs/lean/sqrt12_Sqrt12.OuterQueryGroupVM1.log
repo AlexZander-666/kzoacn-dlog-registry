@@ -1,0 +1,5 @@
+'Sqrt12.OuterQueryGroupVM.hideArrM_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterQueryGroupVM.showArrM_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterQueryGroupVM.swapTwoArrM_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterQueryGroupVM.rModPScanM_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterQueryGroupVM.runGroupFn_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]

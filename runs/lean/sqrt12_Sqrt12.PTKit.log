@@ -1,0 +1,8 @@
+'Sqrt12.PTKit.P.nsqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.PTKit.P.rAdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.PTKit.P.rSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.PTKit.P.rScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.PTKit.P.rMulX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.PTKit.P.rMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.PTKit.nat_pow_le_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.PTKit.overhead_add_two_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]

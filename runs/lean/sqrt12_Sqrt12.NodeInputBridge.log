@@ -1,0 +1,6 @@
+'Sqrt12.NodeInputBridge.buildNodeInput_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeInputBridge.buildNodeInput_sum_eq_lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeInputBridge.computedClearedShellWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeInputBridge.groupDim_le_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeInputBridge.freq_prod_le_overhead_Y4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeInputBridge.maxGaussDim_pow_le_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]

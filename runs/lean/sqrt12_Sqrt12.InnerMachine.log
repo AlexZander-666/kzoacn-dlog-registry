@@ -1,0 +1,4 @@
+'Sqrt12.InnerMachine.innerRun_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.InnerMachine.innerMachine_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.InnerMachine.innerSpace_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.InnerMachine.innerTime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

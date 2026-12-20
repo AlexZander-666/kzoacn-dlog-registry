@@ -1,0 +1,1 @@
+'Sqrt12.OuterQueryVM.queryProg_spec' depends on axioms: [propext, Classical.choice, Quot.sound]

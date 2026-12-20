@@ -1,0 +1,32 @@
+claim_id,status,skill,source_id,section,file,quote,observed_utc
+KZO-C01,VERIFIED,kzo-result-records,README,Results / Discrete logarithms,repo/kzoacn-math/README.md,"$L_q[1/2,\sqrt{12}]$",2026-12-20T22:04:08Z
+KZO-C02,VERIFIED,kzo-result-records,README,Results / Discrete logarithms,repo/kzoacn-math/README.md,$\widetilde O(n^{14})$,2026-12-20T22:04:08Z
+KZO-C03,VERIFIED,kzo-result-records,README,Results / Discrete logarithms,repo/kzoacn-math/README.md,"$L_q[1/2,2\sqrt{6}]$",2026-12-20T22:04:08Z
+KZO-C04,VERIFIED,kzo-statement-scope,README,Results / Discrete logarithms,repo/kzoacn-math/README.md,leaves $c>0$ unspecified,2026-12-20T22:04:08Z
+KZO-C05,VERIFIED,kzo-statement-scope,README,Results / Discrete logarithms,repo/kzoacn-math/README.md,The $\sqrt{12}$ bound awaits full formal verification.,2026-12-20T22:04:08Z
+KZO-C06,VERIFIED,kzo-statement-scope,README,Results / Discrete logarithms,repo/kzoacn-math/README.md,These preprints await independent review.,2026-12-20T22:04:08Z
+KZO-C07,VERIFIED,kzo-statement-scope,dlog main theorem,lean/dlog,repo/kzoacn-math/lean/dlog/DLog/Polyspace/DiscreteLog.lean,theorem main (A a : ℕ) {ε : ℝ} (hε : 0 < ε) :,2026-12-20T22:04:08Z
+KZO-C08,VERIFIED,kzo-statement-scope,dlog main theorem,lean/dlog,repo/kzoacn-math/lean/dlog/DLog/Polyspace/DiscreteLog.lean,Real.exp ((2 * Real.sqrt 6 + ε) * Real.sqrt (Real.log Q * Real.log (Real.log Q))),2026-12-20T22:04:08Z
+KZO-C09,VERIFIED,kzo-statement-scope,ec-dlog-lean theorem,lean/ec-dlog-lean,repo/kzoacn-math/lean/ec-dlog-lean/certified/ECSolve/Verification.lean,"theorem elliptic_discrete_logarithm : ∃ c : ℝ, 0 < c ∧ SearchAt c := by",2026-12-20T22:04:08Z
+KZO-C10,VERIFIED,kzo-statement-scope,ec-dlog-lean theorem,lean/ec-dlog-lean,repo/kzoacn-math/lean/ec-dlog-lean/certified/ECSolve/Verification.lean,theorem single_tape :,2026-12-20T22:04:08Z
+KZO-C11,VERIFIED,kzo-statement-scope,binary-dlog statement,lean/binary-dlog,repo/kzoacn-math/lean/binary-dlog/formal/BinaryPT/PublicStatement.lean,def PolynomialTime : Prop :=,2026-12-20T22:04:08Z
+KZO-C12,VERIFIED,kzo-statement-scope,ec-dlog-sqrt12 rate,lean/ec-dlog-sqrt12,repo/kzoacn-math/lean/ec-dlog-sqrt12/RateSqrtTwelve.lean,theorem tuning : Tuning d √12 := ceiling_tuning (by positivity),2026-12-20T22:04:08Z
+KZO-C13,VERIFIED,kzo-statement-scope,PR#7 Theorem12,lean/ec-dlog-sqrt12,repo/kzoacn-math/lean/ec-dlog-sqrt12/Sqrt12/Theorem12.lean,theorem theorem_1_2_search : ECSolve.Specification.SearchAt (Real.sqrt 12) := by,2026-12-20T22:04:08Z
+KZO-C14,VERIFIED,kzo-statement-scope,PR#7 Theorem12,lean/ec-dlog-sqrt12,repo/kzoacn-math/lean/ec-dlog-sqrt12/Sqrt12/Theorem12.lean,theorem theorem_1_2_all_fields.{u} : ECSolve.Specification.AllFieldsAt.{u} (Real.sqrt 12) :=,2026-12-20T22:04:08Z
+KZO-C15,VERIFIED,kzo-axiom-audit,axioms.txt,lean/ec-dlog-lean,repo/kzoacn-math/lean/ec-dlog-lean/verification/axioms.txt,"'ECSolve.Algorithm.correct' depends on axioms: [propext, Classical.choice, Quot.sound]",2026-12-20T22:04:08Z
+KZO-C16,VERIFIED,kzo-axiom-audit,axioms.txt,lean/ec-dlog-lean,repo/kzoacn-math/lean/ec-dlog-lean/verification/axioms.txt,"'ECSolve.Algorithm.run' depends on axioms: [propext, Classical.choice, Quot.sound]",2026-12-20T22:04:08Z
+KZO-C17,VERIFIED,kzo-axiom-audit,dlog verification,lean/dlog,repo/kzoacn-math/lean/dlog/verification/README.md,"Only `propext`, `Classical.choice` and `Quot.sound` are permitted.",2026-12-20T22:04:08Z
+KZO-C18,VERIFIED,kzo-lean-build,toolchain,lean/dlog,repo/kzoacn-math/lean/dlog/lean-toolchain,leanprover/lean4:v4.33.1,2026-12-20T22:04:08Z
+KZO-C19,VERIFIED,kzo-lean-build,toolchain,lean/ec-dlog-lean,repo/kzoacn-math/lean/ec-dlog-lean/certified/lean-toolchain,leanprover/lean4:v4.30.0-rc2,2026-12-20T22:04:08Z
+KZO-C20,VERIFIED,kzo-lean-build,lakefile,lean/dlog,repo/kzoacn-math/lean/dlog/lakefile.toml,"rev = ""0df444a360eaa60ab8c11dca51a86af692955474""",2026-12-20T22:04:08Z
+KZO-C21,VERIFIED,kzo-lean-build,lakefile,lean/binary-dlog,repo/kzoacn-math/lean/binary-dlog/formal/lakefile.toml,"rev = ""0df444a360eaa60ab8c11dca51a86af692955474""",2026-12-20T22:04:08Z
+KZO-C22,VERIFIED,kzo-lean-build,lakefile,lean/ec-dlog-lean,repo/kzoacn-math/lean/ec-dlog-lean/certified/lakefile.toml,"rev = ""5450b53e5ddc75d46418fabb605edbf36bd0beb6""",2026-12-20T22:04:08Z
+KZO-C23,VERIFIED,kzo-lean-sorry-audit,THEOREM12_README,lean/ec-dlog-sqrt12,repo/kzoacn-math/lean/ec-dlog-sqrt12/THEOREM12_README.md,zero `sorry`,2026-12-20T22:04:08Z
+KZO-C24,VERIFIED,kzo-lean-sorry-audit,THEOREM12_README,lean/ec-dlog-sqrt12,repo/kzoacn-math/lean/ec-dlog-sqrt12/THEOREM12_README.md,0 occurrences of `sorry`,2026-12-20T22:04:08Z
+KZO-C25,VERIFIED,kzo-source-integrity,history,history.md,repo/kzoacn-math/history.md,"Elliptic Curve Discrete Logarithms in L[1/2] Time, version 1",2026-12-20T22:04:08Z
+KZO-C26,VERIFIED,kzo-source-integrity,history,history.md,repo/kzoacn-math/history.md,"Discrete logarithms in binary fields, version 1.3",2026-12-20T22:04:08Z
+KZO-C27,VERIFIED,kzo-source-integrity,history,history.md,repo/kzoacn-math/history.md,"Discrete logarithms, version 2.4",2026-12-20T22:04:08Z
+KZO-C28,VERIFIED,kzo-source-integrity,history,history.md,repo/kzoacn-math/history.md,"Verified elliptic curve discrete logarithms, version 1",2026-12-20T22:04:08Z
+KZO-C29,VERIFIED,kzo-gap-analysis,ec-dlog-lean README,lean/ec-dlog-lean,repo/kzoacn-math/lean/ec-dlog-lean/README.md,The compiler gives an existential exponent.,2026-12-20T22:04:08Z
+KZO-C30,VERIFIED,kzo-gap-analysis,ec-dlog-lean README,lean/ec-dlog-lean,repo/kzoacn-math/lean/ec-dlog-lean/README.md,remain separate claims,2026-12-20T22:04:08Z
+KZO-C31,VERIFIED,kzo-gap-analysis,dlog verification README,lean/dlog,repo/kzoacn-math/lean/dlog/verification/README.md,The paper derives the multitape bit complexity and the total peak-space bound.,2026-12-20T22:04:08Z

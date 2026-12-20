@@ -1,0 +1,4 @@
+'Sqrt12.OuterBranchVMAgrees.evalElem_rHenselInv_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterBranchVMAgrees.anchorPrepFn_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterBranchVMAgrees.colLoopFn_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterBranchVMAgrees.anchorAndColFn_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]

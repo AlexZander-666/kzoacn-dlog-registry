@@ -1,0 +1,5 @@
+'Sqrt12.ModularShell.index_Gamma1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ModularShell.sturm_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ModularShell.shellCount_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ModularShell.exists_common_shell_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ModularShell.residue_coefficients_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]

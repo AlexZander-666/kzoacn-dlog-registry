@@ -1,0 +1,7 @@
+In Lean 4 with Mathlib, what is the cleanest way to formalize the following real-analysis asymptotics implication?
+
+Let t : N -> N and let c > 0 be real. Suppose that for every epsilon > 0, eventually (t q : R) <= exp((c + epsilon) * sqrt(log q * log (log q))). Show that for every epsilon > 0, eventually (t q : R) <= (q : R) ^ epsilon.
+
+My planned proof: (1) show log x / x -> 0 at infinity, e.g. from the little-o fact log =o id; (2) compose with x = log q to get log log q / log q -> 0 along the naturals; (3) use tendsto_order to get log log q <= K^2 * log q eventually for K = epsilon/(c + epsilon/2); (4) deduce sqrt(log q * log log q) <= K * log q; (5) exponentiate and rewrite x^y = exp(log x * y) via Real.rpow_def_of_pos.
+
+Questions: which Mathlib lemma names would you use at each step, what pitfalls should I expect (Nat-to-Real coercions, filter composition, strict vs non-strict limits, sqrt_mul hypotheses, positivity), and is there a shorter or more robust route? Also, what is the standard Mathlib idiom for turning a Tendsto-to-0 statement into an eventual strict bound and then a non-strict one?

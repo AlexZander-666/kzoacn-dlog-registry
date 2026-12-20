@@ -1,0 +1,84 @@
+{
+  "schema": "kzo-dlog-records-v1",
+  "records": [
+    {
+      "id": "R1",
+      "key": "dlog",
+      "family": "Family 001 · General finite fields",
+      "title": "Deterministic discrete logarithms in finite fields via lattice Gaussian sums",
+      "release_tag": "dlog-v2.4",
+      "paper": "preprints/Deterministic-discrete-logarithms-in-finite-fields-via-lattice-Gaussian-sums-December-13-2026/",
+      "claimed_bound": "L_q[1/2, 2√6] (≈ L_q[1/2, 4.899])",
+      "lean_project": "lean/dlog",
+      "lean_scope": "正确性 (solve_correct)、加权运算复杂度 main (L[1/2,2√6])；位复杂度/峰值空间界由论文推出、未 Lean 化",
+      "unknowns": [
+        "位复杂度与空间界的独立复算",
+        "人类专家完整审查"
+      ],
+      "claim_ids": [
+        "KZO-C03",
+        "KZO-C07",
+        "KZO-C08",
+        "KZO-C17",
+        "KZO-C18",
+        "KZO-C20",
+        "KZO-C31"
+      ]
+    },
+    {
+      "id": "R2",
+      "key": "binary-dlog",
+      "family": "Family 002 · Binary fields",
+      "title": "A deterministic polynomial-time algorithm for discrete logarithms in binary fields",
+      "release_tag": "binary-dlog-v1.3",
+      "paper": "preprints/A-deterministic-polynomial-time-algorithm-for-discrete-logarithms-in-binary-fields-December-14-2026/",
+      "claimed_bound": "Õ(n^14) time, Õ(n^9) space",
+      "lean_project": "lean/binary-dlog",
+      "lean_scope": "多项式时间谓词 PolynomialTime 与正确性；位复杂度另行推导",
+      "unknowns": [
+        "具体位复杂度常数的独立复算",
+        "人类专家完整审查"
+      ],
+      "claim_ids": [
+        "KZO-C02",
+        "KZO-C11",
+        "KZO-C21",
+        "KZO-C23"
+      ]
+    },
+    {
+      "id": "R3",
+      "key": "ec-dlog",
+      "family": "Family 003 · Elliptic curves",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time + machine-checked L[1/2,c]",
+      "release_tag": "ec-dlog-sqrt12-v1 / ec-dlog-lean-v1",
+      "paper": "preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026/",
+      "claimed_bound": "L_q[1/2, √12] (Theorem 1.2); Lean: ∃ c>0, L_q[1/2,c]",
+      "lean_project": "lean/ec-dlog-lean + lean/ec-dlog-sqrt12",
+      "lean_scope": "ec-dlog-lean: ∃c>0 SearchAt c 无条件；HEAD PR#7 声称 Theorem 1.2 的 √12 端到端 Lean 化 (Sqrt12/Theorem12.lean)，尚未经外部复核",
+      "unknowns": [
+        "PR#7 Theorem12 端到端重建与公理审计",
+        "README 与 PR#7 的不一致（README 仍写 √12 待形式化）",
+        "人类专家完整审查"
+      ],
+      "claim_ids": [
+        "KZO-C01",
+        "KZO-C04",
+        "KZO-C05",
+        "KZO-C06",
+        "KZO-C09",
+        "KZO-C10",
+        "KZO-C12",
+        "KZO-C13",
+        "KZO-C14",
+        "KZO-C15",
+        "KZO-C16",
+        "KZO-C19",
+        "KZO-C22",
+        "KZO-C24",
+        "KZO-C29",
+        "KZO-C30"
+      ]
+    }
+  ]
+}

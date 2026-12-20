@@ -1,0 +1,4 @@
+'Sqrt12.CurveNetBridgePT.denomCommonMemo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.CurveNetBridgePT.sphereChain_eq_dest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.CurveNetBridgePT.sphereStep_branch_tate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.CurveNetBridgePT.memoTableSize_le_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]

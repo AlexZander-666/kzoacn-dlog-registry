@@ -1,0 +1,29 @@
+{
+  "schema": "kzo-original-result-v1",
+  "id": "KZO-ORIG-001",
+  "title": "L[1/2,c] rate implies subpolynomial time (beats the q^(1/2) Pollard-rho benchmark)",
+  "file": "experiments/KZO-ORIG-001/KzoOriginal.lean",
+  "sha256": "50dc8a992ef30dd2bf871a09e2ad64c606a9de4083a2f8e41b1e554f432616d0",
+  "theorems": [
+    "KzoOriginal.tendsto_log_div_id",
+    "KzoOriginal.tendsto_loglog_div_log",
+    "KzoOriginal.rate_subpolynomial",
+    "KzoOriginal.rate_lt_half",
+    "KzoOriginal.sqrt12_lt_two_sqrt6"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "compiled": true,
+  "compile_cmd": "cd repo/kzoacn-math/lean/dlog && lake env lean <abs>/experiments/KZO-ORIG-001/KzoOriginal.lean",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "evidence": [
+    "experiments/KZO-ORIG-001/axioms_check.txt",
+    "experiments/KZO-ORIG-001/check.sh"
+  ],
+  "limitations": "complexity-class corollary only; no constant improvement; uses a verbatim copy of ECSolve.Specification.rate",
+  "checked_utc": "2026-12-20T10:35:00Z"
+}

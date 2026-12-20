@@ -1,0 +1,4 @@
+'Sqrt12.GramEvalPT.levelBaseEval_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.GramEvalPT.gramEntryEval_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.GramEvalPT.P_levelBaseEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.GramEvalPT.P_gramEntryEval' depends on axioms: [propext, Classical.choice, Quot.sound]

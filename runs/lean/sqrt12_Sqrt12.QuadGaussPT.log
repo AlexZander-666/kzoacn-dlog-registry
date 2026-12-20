@@ -1,0 +1,8 @@
+'Sqrt12.ApproxPT.approxExpNegPi_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ApproxPT.approxEE_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ApproxPT.approxSqrt_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.ApproxPT.dyadicRound_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.LinearPhasePT.linearPhaseEval_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.LinearPhasePT.linearPhaseEval_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadGaussPT.quadGaussEval_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.QuadGaussPT.quadGaussEval_P' depends on axioms: [propext, Classical.choice, Quot.sound]

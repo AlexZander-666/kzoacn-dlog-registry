@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this verification artifact and identify the version used."
+title: "KZOACN-DLOG-REGISTRY: independent Lean 4 re-verification of three discrete-logarithm results and a verified asymptotic corollary"
+version: "1.0.0"
+date-released: 2026-12-20
+repository-code: "https://github.com/AlexZander-666/kzoacn-dlog-registry"
+authors:
+  - family-names: Zuo
+    given-names: Bowen
+    affiliation: East China University of Science and Technology
+    email: blackwhitez246@gmail.com
+  - family-names: Luo
+    given-names: Xiaojuan
+    affiliation: East China University of Science and Technology
+    email: luoxj@ecust.edu.cn
+contact:
+  - family-names: Luo
+    given-names: Xiaojuan
+    email: luoxj@ecust.edu.cn

@@ -1,0 +1,10 @@
+# upstream clone and build products (not part of this artifact)
+repo/
+**/.lake/
+runs/lean/sqrt12-objects/
+__pycache__/
+*.olean
+*.ilean
+*.trace
+*.c
+*.o

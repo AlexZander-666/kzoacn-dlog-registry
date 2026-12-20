@@ -1,0 +1,6 @@
+'Sqrt12.SphereGroupExp.quad_evalZ_eq_sum_univBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.SphereGroupExp.univBasisQF_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.SphereGroupExp.prod_unit_zpow_factorize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.SphereGroupExp.shifted_node_eval_eq_shiftedGroupPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.SphereGroupExp.groupTExpQF_evalZ_and_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.SphereGroupExp.groupUnitExp_prod_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

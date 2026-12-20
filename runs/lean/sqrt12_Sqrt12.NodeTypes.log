@@ -1,0 +1,7 @@
+'Sqrt12.NodeTypes.QuadFormData.evalZ_eq_quadPhaseQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeTypes.fifthRootCeil_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeTypes.shortBoxFinalW_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeTypes.nodeTargetPoly_natDegree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeTypes.nodeTargetPoly_coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeTypes.nodeTargetRem_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeTypes.P.polyRedMod' depends on axioms: [propext, Classical.choice, Quot.sound]

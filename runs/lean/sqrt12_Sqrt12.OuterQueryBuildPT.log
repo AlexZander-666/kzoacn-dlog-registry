@@ -1,0 +1,6 @@
+'Sqrt12.OuterQueryBuildPT.X_query_width_le_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterQueryBuildPT.P_buildGroupRunCtx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterQueryBuildPT.buildGroupRunCtx_expCols_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterQueryBuildPT.buildGroupRunCtx_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterQueryBuildPT.buildGroupRunCtx_mask_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterQueryBuildPT.buildGroupRunCtx_width_le_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]

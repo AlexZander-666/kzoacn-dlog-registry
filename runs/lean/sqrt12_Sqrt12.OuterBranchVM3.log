@@ -1,0 +1,3 @@
+'Sqrt12.OuterBranchVM.pairLoopFn_spaceRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterBranchVM.pairLoopFn_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterBranchVM.denomPowMachine_spaceRuns' depends on axioms: [propext, Classical.choice, Quot.sound]

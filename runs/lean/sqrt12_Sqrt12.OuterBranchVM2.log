@@ -1,0 +1,3 @@
+'Sqrt12.OuterBranchVM2.memStep_anchorPrep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterBranchVM2.colLoopFn_spaceRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.OuterBranchVM2.anchorAndColFn_spaceRuns' depends on axioms: [propext, Classical.choice, Quot.sound]

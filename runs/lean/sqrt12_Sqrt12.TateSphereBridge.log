@@ -1,0 +1,54 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'Sqrt12.TateSphereBridge.exists_cleared_shell_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.ClearedShellWeights.sum_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.top_mem_topBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.assemble_bound_of_repDomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.paritySub_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.parityEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.paritySub_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.sum_sectorTerm_eq_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.front_sector_shell_weighted_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.off_face_sector_shell_weighted_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.lemma_6_2_multi_factor_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.chainWeight_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.sphereSum_eq_chain_normalForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.tate_net_eq_theta_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.tate_regular_eq_sector_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.shiftedGroupPoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.shiftedGroupPoly_natDegree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.shiftedGroupPoly_coeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.group_recovery_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.LiftedGroupSpec.recover_eq_trunc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.ChainStepRecoverySpec.reconstruct_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Sqrt12.TateSphereBridge.sphereSum_eq_lifted_interpolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.group_count_le_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.summation_vars_le_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.truncation_K_le_overhead_Y_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.nodes_N_le_overhead_Y_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.shellCutoff_le_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.TateSphereBridge.short_record_bitlengths_le_overhead' depends on axioms: [propext, Classical.choice, Quot.sound]

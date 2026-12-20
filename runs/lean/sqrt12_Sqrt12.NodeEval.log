@@ -1,0 +1,6 @@
+'Sqrt12.NodeEval.auxPrimes_product_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeEval.signed_crt_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeEval.centeredLift_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeEval.poly_aux_eval_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeEval.proposition_8_1_frequencies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.NodeEval.lemma_10_3_inner_loops' depends on axioms: [propext, Classical.choice, Quot.sound]

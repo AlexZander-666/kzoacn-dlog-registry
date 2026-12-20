@@ -1,0 +1,4 @@
+'Sqrt12.DenomMemoVM.realizes_seriesBinPow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.DenomMemoVM.realizes_eulerCubeProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.DenomMemoVM.denomCommonMemoK_VM_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sqrt12.DenomMemoVM.denomCommonMemoSeries_VM_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
